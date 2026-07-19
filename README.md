@@ -1,4 +1,4 @@
-# Football Cam
+# 2FA Cam
 
 A minimal Android camera app for recording sideline sports clips.
 
